@@ -1,0 +1,35 @@
+# ── Konfigurasi sensitif ─────────────────────────────
+config/database.php
+config/app.php
+
+# ── Database ─────────────────────────────────────────
+database/install.sql
+database/import_pegawai.sql
+database/*.sql
+
+# ── Uploads & storage ────────────────────────────────
+assets/uploads/
+assets/js/models/
+
+# ── Vendor ───────────────────────────────────────────
+vendor/
+
+# ── Cache & log ──────────────────────────────────────
+*.log
+*.cache
+storage/
+
+# ── OS files ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Environment ──────────────────────────────────────
+.env
+.env.local

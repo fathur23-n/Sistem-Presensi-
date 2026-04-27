@@ -1,0 +1,142 @@
+/* themes.css — Definisi warna per tema */
+
+/* Default / Biru */
+:root, [data-theme="biru"] {
+  --tema:       #2563EB;
+  --tema-dark:  #1D4ED8;
+  --tema-light: #DBEAFE;
+  --bg:         #F8FAFC;
+  --card-bg:    #FFFFFF;
+  --border:     #E2E8F0;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #1E293B;
+  --sidebar-text: #CBD5E1;
+  --sidebar-active: #2563EB;
+}
+
+[data-theme="hijau"] {
+  --tema:       #059669;
+  --tema-dark:  #047857;
+  --tema-light: #D1FAE5;
+  --bg:         #F0FDF4;
+  --card-bg:    #FFFFFF;
+  --border:     #D1FAE5;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #064E3B;
+  --sidebar-text: #A7F3D0;
+  --sidebar-active: #059669;
+}
+
+[data-theme="ungu"] {
+  --tema:       #7C3AED;
+  --tema-dark:  #6D28D9;
+  --tema-light: #EDE9FE;
+  --bg:         #FAF5FF;
+  --card-bg:    #FFFFFF;
+  --border:     #DDD6FE;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #2E1065;
+  --sidebar-text: #C4B5FD;
+  --sidebar-active: #7C3AED;
+}
+
+[data-theme="merah"] {
+  --tema:       #DC2626;
+  --tema-dark:  #B91C1C;
+  --tema-light: #FEE2E2;
+  --bg:         #FFF5F5;
+  --card-bg:    #FFFFFF;
+  --border:     #FECACA;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #7F1D1D;
+  --sidebar-text: #FECACA;
+  --sidebar-active: #DC2626;
+}
+
+[data-theme="oranye"] {
+  --tema:       #EA580C;
+  --tema-dark:  #C2410C;
+  --tema-light: #FFEDD5;
+  --bg:         #FFF7ED;
+  --card-bg:    #FFFFFF;
+  --border:     #FED7AA;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #431407;
+  --sidebar-text: #FED7AA;
+  --sidebar-active: #EA580C;
+}
+
+[data-theme="teal"] {
+  --tema:       #0D9488;
+  --tema-dark:  #0F766E;
+  --tema-light: #CCFBF1;
+  --bg:         #F0FDFA;
+  --card-bg:    #FFFFFF;
+  --border:     #99F6E4;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #134E4A;
+  --sidebar-text: #99F6E4;
+  --sidebar-active: #0D9488;
+}
+
+[data-theme="dark"] {
+  --tema:       #6366F1;
+  --tema-dark:  #4F46E5;
+  --tema-light: #312E81;
+  --bg:         #0F172A;
+  --card-bg:    #1E293B;
+  --border:     #334155;
+  --text:       #E2E8F0;
+  --text-muted: #94A3B8;
+  --sidebar-bg: #020617;
+  --sidebar-text: #94A3B8;
+  --sidebar-active: #6366F1;
+}
+
+[data-theme="pink"] {
+  --tema:       #DB2777;
+  --tema-dark:  #BE185D;
+  --tema-light: #FCE7F3;
+  --bg:         #FFF1F2;
+  --card-bg:    #FFFFFF;
+  --border:     #FBCFE8;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #500724;
+  --sidebar-text: #FBCFE8;
+  --sidebar-active: #DB2777;
+}
+
+[data-theme="coklat"] {
+  --tema:       #92400E;
+  --tema-dark:  #78350F;
+  --tema-light: #FEF3C7;
+  --bg:         #FFFBEB;
+  --card-bg:    #FFFFFF;
+  --border:     #FDE68A;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #451A03;
+  --sidebar-text: #FDE68A;
+  --sidebar-active: #92400E;
+}
+
+[data-theme="cyan"] {
+  --tema:       #0284C7;
+  --tema-dark:  #0369A1;
+  --tema-light: #E0F2FE;
+  --bg:         #F0F9FF;
+  --card-bg:    #FFFFFF;
+  --border:     #BAE6FD;
+  --text:       #1E293B;
+  --text-muted: #64748B;
+  --sidebar-bg: #0C4A6E;
+  --sidebar-text: #BAE6FD;
+  --sidebar-active: #0284C7;
+}
